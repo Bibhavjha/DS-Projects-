@@ -2,7 +2,7 @@
 This Repository includes Data Science and Machine Learning projects from basics to advanced mostly done in jupyter notebook or google collab.  
 
 
-# projct -2
+# Project -2
 # 🎗️ Breast Cancer Classification with a Neural Network
 
 A complete machine learning project built in Python using **TensorFlow/Keras** and **Scikit-Learn** to classify breast cancer tumors as either **Benign** or **Malignant**.
